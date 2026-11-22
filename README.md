@@ -1,91 +1,68 @@
-## 👨‍💻 About Me
+👨‍💻 About Me
 
-Hi! I'm **Andrii** 👋
+Hi! I'm Andrii 👋
 
-I'm currently studying **Full Stack Development at GoIT** and developing my skills in web development.
+I'm an aspiring Full Stack Developer, currently completing the Full Stack Development program at GoIT.
 
-I learn by building projects, completing practical tasks, and working with other developers on team projects.
+I learn by building: responsive websites with HTML and CSS, interactive pages with JavaScript (DOM, events, event delegation), and my first projects in TypeScript.
 
----
+I use Git and GitHub for daily work and have collaborated with other developers on a team project, where I took the role of Scrum Master and built the Testimonials section.
 
-## 💻 Technologies I'm Learning
+🚀 I'm open to internships, Junior positions and collaboration on interesting projects. Feel free to reach out!
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" />
-</p>
+📍 Bad Berleburg, Germany
 
-**HTML5 • CSS3 • JavaScript • TypeScript**
+💻 Technologies
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" /> </p>
 
-### 🛠️ Tools
+HTML5 • CSS3 • JavaScript • TypeScript
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" />
-</p>
+🛠️ Tools
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" alt="GitHub" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" /> </p>
 
-**Git • GitHub • Vite • VS Code**
+Git • GitHub • Vite • VS Code
 
----
+🚀 My Projects
+💎 Handmade Jewelry
 
-## 🚀 My Projects
+A team project created as part of my Full Stack Development course at GoIT.
 
-### 💎 Handmade Jewelry
+I worked as a Scrum Master and developed the Testimonials section.
 
-A team project created as part of my **Full Stack Development course at GoIT**.
+🔗 View Repository
 
-I worked as a **Scrum Master** and also contributed to the development of the **Testimonials section**.
+⛵ YachtJet
 
-🔗 [View Repository](https://github.com/AndriiMy/handmade_jewelry)
+A responsive website built with HTML & CSS.
 
----
+🔗 View Repository
 
-### ⛵ YachtJet
+⚡ JavaScript Projects
 
-A responsive website project built with **HTML & CSS**.
+Practice projects on JavaScript, DOM manipulation, events and event delegation.
 
-🔗 [View Repository](https://github.com/AndriiMy/YachtJet)
+🔗 JavaScript HW 07
+🔗 JavaScript HW 08
 
----
+🔷 TypeScript Basics
 
-### ⚡ JavaScript Projects
+Practical exercises and tasks covering the fundamentals of TypeScript.
 
-Practice projects focused on **JavaScript, DOM manipulation, events and event delegation**.
+🔗 View TypeScript Project
 
-🔗 [JavaScript HW 07](https://github.com/AndriiMy/goit-js-hw-07)  
-🔗 [JavaScript HW 08](https://github.com/AndriiMy/goit-js-hw-08)
+🌍 Languages
 
----
+🇬🇧 English — A1–A2
+🇩🇪 German — A2
+🇺🇦 Ukrainian — Native
+🇷🇺 Russian — Fluent
 
-### 🔷 TypeScript Basics
+📫 Contact Me
 
-My current **TypeScript** learning project with practical exercises and tasks.
+LinkedIn
 
-🔗 [View TypeScript Project](https://github.com/AndriiMy/01-ts-basics)
+GitHub
 
----
+🌍 Based in Germany 🇩🇪 | From Ukraine 🇺🇦
 
-## 🌍 Languages
-
-🇺🇦 **Ukrainian** — Native  
-🇷🇺 **Russian** — Fluent  
-🇩🇪 **German** — A2  
-🇬🇧 **English** — A1–A2
-
----
-
-## 📫 Contact Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-AndriiMy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndriiMy)
-
-[![Instagram](https://img.shields.io/badge/Instagram-@_.andrii__mykhailov._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_.andrii__mykhailov._/)
-
-🌍 **Based in Germany 🇩🇪 | From Ukraine 🇺🇦**
-
----
-
-💻 **Learning • Building • Improving**
+💻 Learning • Building • Improving
