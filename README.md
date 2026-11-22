@@ -86,7 +86,7 @@ Practical exercises and tasks covering the fundamentals of **TypeScript**.
 
 ## 📫 Contact Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrii_Mykhailov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrii_Mykhailov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andrii-mykhailov-72421b451)
 
 [![GitHub](https://img.shields.io/badge/GitHub-AndriiMy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndriiMy)
 
