@@ -97,7 +97,7 @@ Practical exercises and tasks covering the fundamentals of **TypeScript**.
 🇬🇧 **English** — A1–A2  
 🇩🇪 **German** — A2  
 🇺🇦 **Ukrainian** — Native  
-🇷🇺 **Russian** — Fluent
+🇷🇺 **Russian** — Native
 
 ---
 
