@@ -50,6 +50,23 @@ I worked as a **Scrum Master** and developed the **Testimonials section**.
 
 ---
 
+### 📚 Booksy — Online Bookstore
+A responsive online bookstore built with HTML, CSS, JavaScript, and Vite.
+
+Features include:
+
+Dynamic book catalog and category filtering
+
+REST API integration using Axios
+
+Interactive book details
+
+Responsive layout and interactive sliders
+
+🔗 [View Repository](https://github.com/AndriiMy/marketplace-client)
+
+---
+
 ### ⛵ YachtJet
 
 A responsive website built with **HTML & CSS**.
